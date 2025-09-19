@@ -1,0 +1,40 @@
+{
+  "name": "tutedude-proctoring-system",
+  "version": "1.0.0",
+  "description": "Video proctoring system with focus and object detection",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "build": "webpack --mode production",
+    "build:dev": "webpack --mode development"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2",
+    "multer": "^1.4.5-lts.1",
+    "mongoose": "^7.5.0",
+    "cors": "^2.8.5",
+    "helmet": "^7.0.0",
+    "dotenv": "^16.3.1",
+    "pdfkit": "^0.13.0",
+    "moment": "^2.29.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "webpack": "^5.88.2",
+    "webpack-cli": "^5.1.4",
+    "html-webpack-plugin": "^5.5.3",
+    "css-loader": "^6.8.1",
+    "style-loader": "^3.3.3"
+  },
+  "keywords": [
+    "proctoring",
+    "video",
+    "detection",
+    "focus",
+    "object-detection"
+  ],
+  "author": "Tutedude SDE Assignment",
+  "license": "MIT"
+}
